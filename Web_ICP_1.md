@@ -53,7 +53,6 @@ I have forked one of my projects repository from my team-mate.
 
 ![](https://github.com/koushikkatakam1995/Web-Mobile-Programming_ICP/blob/master/Web_Programming/ICP_1/Documentation/Task_8%20(1).png)
 
-![](https://github.com/koushikkatakam1995/Web-Mobile-Programming_ICP/blob/master/Web_Programming/ICP_1/Documentation/Task_8%20(2).png)
 
 **9.Create an issue and describe your pull request**
 
