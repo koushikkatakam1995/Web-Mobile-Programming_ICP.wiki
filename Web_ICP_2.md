@@ -18,8 +18,43 @@ As a part of this task, a HTML file is created and in a single file various exam
 
 **Code snippets:**
 
+Index.html
+
+![](https://github.com/koushikkatakam1995/Web-Mobile-Programming_ICP/blob/master/Web_Programming/ICP_2/Documentation/HTML.PNG)
+
+Headings and unordered list
+
+![](https://github.com/koushikkatakam1995/Web-Mobile-Programming_ICP/blob/master/Web_Programming/ICP_2/Documentation/HTML_1.PNG)
+
+Ordered list, paragraph, strong tag, div elements
+
+![](https://github.com/koushikkatakam1995/Web-Mobile-Programming_ICP/blob/master/Web_Programming/ICP_2/Documentation/HTML_2.PNG)
+
+Video tag
+
+![](https://github.com/koushikkatakam1995/Web-Mobile-Programming_ICP/blob/master/Web_Programming/ICP_2/Documentation/HTML_3.PNG)
+
+Images and Hyperlink
+
+![](https://github.com/koushikkatakam1995/Web-Mobile-Programming_ICP/blob/master/Web_Programming/ICP_2/Documentation/HTML_4.PNG)
 
 **Output:**
+
+Headings and unordered list
+
+![](https://github.com/koushikkatakam1995/Web-Mobile-Programming_ICP/blob/master/Web_Programming/ICP_2/Documentation/Output_1_1.PNG)
+
+Ordered list and div element
+
+![](https://github.com/koushikkatakam1995/Web-Mobile-Programming_ICP/blob/master/Web_Programming/ICP_2/Documentation/Output_1_2.PNG)
+
+Paragraph and video tags
+
+![](https://github.com/koushikkatakam1995/Web-Mobile-Programming_ICP/blob/master/Web_Programming/ICP_2/Documentation/Output_1_3.PNG)
+
+Images and Hyperlinks
+
+![](https://github.com/koushikkatakam1995/Web-Mobile-Programming_ICP/blob/master/Web_Programming/ICP_2/Documentation/Output_1_4.PNG)
 
 
 _**CSS Task**_
@@ -28,18 +63,25 @@ _**CSS Task**_
 
 To do this task, I have used the inclass source code as a base code and then added the notifications icon and the photograph to the code.
 
+![](https://github.com/koushikkatakam1995/Web-Mobile-Programming_ICP/blob/master/Web_Programming/ICP_2/Documentation/CSS_1.PNG)
+
 To have a recently opened tabs, I have used a css file where I have created which is used for the stylings and the HTML page consists of the code which is viewable.
+
+![](https://github.com/koushikkatakam1995/Web-Mobile-Programming_ICP/blob/master/Web_Programming/ICP_2/Documentation/CSS_2.PNG)
 
 **Output:**
 
-
+![](https://github.com/koushikkatakam1995/Web-Mobile-Programming_ICP/blob/master/Web_Programming/ICP_2/Documentation/Output_2.PNG)
 
 **Task 2: Create a 'cube-shaped color grid' using div elements**
 
 Using the same CSS file which have been designed for the above task, I have written a separate HTML file for displaying the grid colors.
 
+![](https://github.com/koushikkatakam1995/Web-Mobile-Programming_ICP/blob/master/Web_Programming/ICP_2/Documentation/CSS_4.PNG)
 
 **Output:**
+
+![](https://github.com/koushikkatakam1995/Web-Mobile-Programming_ICP/blob/master/Web_Programming/ICP_2/Documentation/Output_3.PNG)
 
 
 [Video Link]
