@@ -42,6 +42,5 @@ Using the same CSS file which have been designed for the above task, I have writ
 **Output:**
 
 
-[Video Link](https://drive.google.com/open?id=1U0DFfDfKha4-1RIKr66ujrtEdmT1ckX7)
-
+[Video Link]
 
