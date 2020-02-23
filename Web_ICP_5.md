@@ -43,9 +43,9 @@ JavaScript Code:
 
 ![](https://github.com/koushikkatakam1995/Web-Mobile-Programming_ICP/blob/master/Web_Programming/ICP_5/Documentation/Todo_Output_1.PNG)
 
-![](https://github.com/koushikkatakam1995/Web-Mobile-Programming_ICP/blob/master/Web_Programming/ICP_5/Documentation/Todo_output_2.PNG)
+![](https://github.com/koushikkatakam1995/Web-Mobile-Programming_ICP/blob/master/Web_Programming/ICP_5/Documentation/Todo_Output_2.PNG)
 
-![](https://github.com/koushikkatakam1995/Web-Mobile-Programming_ICP/blob/master/Web_Programming/ICP_5/Documentation/Todo_output_3.PNG)
+![](https://github.com/koushikkatakam1995/Web-Mobile-Programming_ICP/blob/master/Web_Programming/ICP_5/Documentation/Todo_Output_3.PNG)
 
 **Task_2**
 
@@ -65,8 +65,8 @@ JavaScript Code:
 
 **Results:**
 
-![](https://github.com/koushikkatakam1995/Web-Mobile-Programming_ICP/blob/master/Web_Programming/ICP_5/Documentation/Calculator_output_1.PNG)
+![](https://github.com/koushikkatakam1995/Web-Mobile-Programming_ICP/blob/master/Web_Programming/ICP_5/Documentation/Calculator_Output_1.PNG)
 
-![](https://github.com/koushikkatakam1995/Web-Mobile-Programming_ICP/blob/master/Web_Programming/ICP_5/Documentation/Calculator_output_2.PNG)
+![](https://github.com/koushikkatakam1995/Web-Mobile-Programming_ICP/blob/master/Web_Programming/ICP_5/Documentation/Calculator_Output_2.PNG)
 
-![](https://github.com/koushikkatakam1995/Web-Mobile-Programming_ICP/blob/master/Web_Programming/ICP_5/Documentation/Calculator_output_3.PNG)
+![](https://github.com/koushikkatakam1995/Web-Mobile-Programming_ICP/blob/master/Web_Programming/ICP_5/Documentation/Calculator_Output_3.PNG)
