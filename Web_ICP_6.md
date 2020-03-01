@@ -16,8 +16,10 @@ The main objective of this tutorial is to understand concepts of routers, servic
 **Steps done to achieve the above task:**
 
 1.Get the API keys from both the API's (Edamam and Foursquare).
-2. Obtain the response by making the http request.
-3. Parse the JSON and append to HTML using angular directives.
+
+2.Obtain the response by making the http request.
+
+3.Parse the JSON and append to HTML using angular directives.
 
 **Screenshots of the code:**
 
