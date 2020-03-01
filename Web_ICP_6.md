@@ -15,40 +15,39 @@ The main objective of this tutorial is to understand concepts of routers, servic
 
 **Steps done to achieve the above task:**
 
-1. Obtain the client ID and client secret from the Four square API.
-2. Obtain the keys from the Edamam API.
-3. Using http called and got the response
-4. Parsed JSON and appended to HTML using angular directives
+1.Get the API keys from both the API's (Edamam and Foursquare).
+2. Obtain the response by making the http request.
+3. Parse the JSON and append to HTML using angular directives.
 
 **Screenshots of the code:**
 
 The places are obtained by adding the following lines of code:
 
-![](https://github.com/SaitejaswiK/CSEE5590_Web-MobileProgramming_ICP/blob/master/Web_programming/ICP_6/Documentation/place.PNG)
+![](https://github.com/koushikkatakam1995/Web-Mobile-Programming_ICP/blob/master/Web_Programming/ICP_6/Documentation/place.PNG)
 
-The recipies are obtained by adding the following lines:
+The recipes are obtained by adding the following lines:
 
-![](https://github.com/SaitejaswiK/CSEE5590_Web-MobileProgramming_ICP/blob/master/Web_programming/ICP_6/Documentation/recipie.PNG)
+![](https://github.com/koushikkatakam1995/Web-Mobile-Programming_ICP/blob/master/Web_Programming/ICP_6/Documentation/recipe.PNG)
 
 **Results:**
 
 The keys obtained from Foursqare API:
 
-![](https://github.com/SaitejaswiK/CSEE5590_Web-MobileProgramming_ICP/blob/master/Web_programming/ICP_6/Documentation/Foursquare.PNG)
+![](https://github.com/koushikkatakam1995/Web-Mobile-Programming_ICP/blob/master/Web_Programming/ICP_6/Documentation/foursquare.PNG)
 
 The keys obtained from Edamam API:
 
-![](https://github.com/SaitejaswiK/CSEE5590_Web-MobileProgramming_ICP/blob/master/Web_programming/ICP_6/Documentation/Edamam.PNG)
+![](https://github.com/koushikkatakam1995/Web-Mobile-Programming_ICP/blob/master/Web_Programming/ICP_6/Documentation/edamam.PNG)
 
 
 Home_page:
 
-![](https://github.com/SaitejaswiK/CSEE5590_Web-MobileProgramming_ICP/blob/master/Web_programming/ICP_6/Documentation/Output_1.PNG)
+![](https://github.com/koushikkatakam1995/Web-Mobile-Programming_ICP/blob/master/Web_Programming/ICP_6/Documentation/output_1.PNG)
 
 Population result:
 
-![](https://github.com/SaitejaswiK/CSEE5590_Web-MobileProgramming_ICP/blob/master/Web_programming/ICP_6/Documentation/Output_2.PNG)
+![](https://github.com/koushikkatakam1995/Web-Mobile-Programming_ICP/blob/master/Web_Programming/ICP_6/Documentation/output_2.PNG)
 
 Navigation:
 
-![](https://github.com/SaitejaswiK/CSEE5590_Web-MobileProgramming_ICP/blob/master/Web_programming/ICP_6/Documentation/Output_3.PNG)
+![](https://github.com/koushikkatakam1995/Web-Mobile-Programming_ICP/blob/master/Web_Programming/ICP_6/Documentation/output_3.PNG)
