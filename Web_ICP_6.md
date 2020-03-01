@@ -1,19 +1,19 @@
 # ICP 6
 
-## Name: Saitejaswi Koppuravuri
-## Class ID: 15
+## Name: Koushik Katakam
+## Class ID: 13
 
 
 **Objective:**
 
-The main objective of this tutorial is to understand the concept of REST API in angular.
+The main objective of this tutorial is to understand concepts of routers, services, HTTP and RESTful API's in Angular.
 
 **_Task:_**
 
 1. Create an application in Angular which displays nearby restaurants (Hint: Use FoursquareAPI)
 2. Create an application in Angular which displays recipes (Hint: Use EDAMAMAPI)If possible, combine both the APIs in a single application. (Given starter code has both together. Change the UI if you are going use this)
 
-Steps done to achieve the above task:
+**Steps done to achieve the above task:**
 
 1. Obtain the client ID and client secret from the Four square API.
 2. Obtain the keys from the Edamam API.
